@@ -1,0 +1,28 @@
+.the{
+    color: green;
+}
+.article{
+    color: blu;
+    padding-left: px;
+}
+.images{
+    color: ;
+    background-color: ;
+    padding-left: ;
+}
+*{
+    background-color: black;
+    color: green;
+}
+.img{
+    margin-top: 20px;
+}
+nav,ul,li{
+    display: 
+    text-decoration: none;
+}
+nav,ul,li:hover{
+    background-color: black;
+    padding: 5px;
+    font-size: 25px;
+}
